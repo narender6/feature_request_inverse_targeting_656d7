@@ -1,0 +1,10 @@
+[build-system]
+requires=['setuptools']
+build-backend='setuptools.build_meta'
+[project]
+name='feature_request_inverse_targeting_656d7'
+version='0.1.0'
+py-modules=['feature_request_inverse_targeting_656d7']
+dependencies=[]
+[tool.setuptools]
+py-modules=['feature_request_inverse_targeting_656d7']
